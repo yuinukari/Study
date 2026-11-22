@@ -49,6 +49,7 @@ public class GlobalExceptionHandler {
         body.put("error", "Internal Server Error");
         body.put("message", "サーバーエラーが発生しました");
         body.put("timestamp", LocalDateTime.now().toString());
+        //
         return ResponseEntity.internalServerError().body(body);
     }
 }
